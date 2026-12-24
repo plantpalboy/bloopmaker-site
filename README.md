@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/banner.svg" width="100%" alt="bloopmaker.net: the website for bloop maker"></p>
+<p align="center"><img src="docs/banner.gif" width="100%" alt="bloopmaker.net: the website for bloop maker. a typed dog fetches the page and it lands block by block"></p>
 
 # bloopmaker.net
 
