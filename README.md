@@ -2,15 +2,17 @@
 
 # bloopmaker.net
 
-the website for [Bloop Maker](https://github.com/plantpalboy/bloop-maker), a little desktop app that writes original video game music from code. no ai, no samples, just notes.
+the website for [Bloop Maker](https://github.com/plantpalboy/bloop-maker). press a picture, get a game song. free, no ai, just music rules written in code.
 
 live at **[bloopmaker.net](https://bloopmaker.net)**
 
-<p align="center"><img src="docs/screenshot.png" width="800" alt="The bloopmaker.net home page"></p>
+<p align="center"><img src="docs/screenshot.png" width="800" alt="The bloopmaker.net home page: twelve mood buttons that each write a song"></p>
 
 ## what's in here
 
-- plain html + css, no build step: `index.html`, `how-it-works.html`, `examples.html`, `faq.html`, `about.html`
-- `app/` is the browser build of the app
-- `media/` has the screenshots, `examples/` has the example songs list
-- served with GitHub Pages
+- `index.html`: the whole site, one page. the mood buttons write and play real songs.
+- `app/`: the app itself, running in the browser.
+- the old page addresses (`examples.html`, `faq.html` and so on) only send you to the new page.
+- no trackers and no visit counter.
+
+everything except this readme and `docs/` is built from the [bloop-maker](https://github.com/plantpalboy/bloop-maker) repo with `npm run build:site`, so make changes there. served with GitHub Pages.
